@@ -8,15 +8,15 @@ Code, exercises and solutions from the free NetAcademy course on YouTube.
 |---|---|---|---|
 | 1 | Write your first program | [Watch](https://youtu.be/ba057Pvvxc4) | [Code](01-first-program/code) · [Exercises](01-first-program/exercises) |
 | 2 | Set up your computer with VS Code | [Watch](https://youtu.be/MIaYjAyJYjM) | [Code](02-setup/code) · [Exercises](02-setup/exercises) |
-| 3 | Variables | [Playlist](https://www.youtube.com/playlist?list=PLD1cetPscGlA) | [Code](03-variables/code) · [Exercises](03-variables/exercises) |
+| 3 | Variables | Coming soon | [Code](03-variables/code) · [Exercises](03-variables/exercises) |
 | 4 | Numbers and text | [Watch](https://youtu.be/dmSSFuxW3Cc) | [Code](04-numbers-and-text/code) · [Exercises](04-numbers-and-text/exercises) |
 | 5 | User input | [Watch](https://youtu.be/EEvCNp1a9N8) | [Code](05-input/code) · [Exercises](05-input/exercises) |
 | 6 | Project: bill splitter | [Watch](https://youtu.be/PX4pwULwKt8) | [Code](06-bill-splitter/code) · [Exercises](06-bill-splitter/exercises) |
 | 7 | if, elif, else | [Watch](https://youtu.be/_EuWDmryyU0) | [Code](07-if-elif-else/code) · [Exercises](07-if-elif-else/exercises) |
 | 8 | and, or, not | [Watch](https://youtu.be/7sRTSEFg0xU) | [Code](08-and-or-not/code) · [Exercises](08-and-or-not/exercises) |
-| 9 | while loops | [Playlist](https://www.youtube.com/playlist?list=PLD1cetPscGlA) | [Code](09-while/code) · [Exercises](09-while/exercises) |
-| 10 | for loops and range | [Playlist](https://www.youtube.com/playlist?list=PLD1cetPscGlA) | [Code](10-for-range/code) · [Exercises](10-for-range/exercises) |
-| 11 | Find any bug: errors and the debugger | [Playlist](https://www.youtube.com/playlist?list=PLD1cetPscGlA) | [Code](11-debugging/code) · [Exercises](11-debugging/exercises) |
+| 9 | while loops | [Watch](https://youtu.be/SL5A44d9Iu8) | [Code](09-while/code) · [Exercises](09-while/exercises) |
+| 10 | for loops and range | [Watch](https://youtu.be/EI78t29B69M) | [Code](10-for-range/code) · [Exercises](10-for-range/exercises) |
+| 11 | Find any bug: errors and the debugger | Coming soon | [Code](11-debugging/code) · [Exercises](11-debugging/exercises) |
 
 Code from the course trailer is in [`00-trailer`](00-trailer).
 
