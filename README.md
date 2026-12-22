@@ -14,6 +14,9 @@ Code, exercises and solutions from the free NetAcademy course on YouTube.
 | 6 | Project: bill splitter | [Watch](https://youtu.be/PX4pwULwKt8) | [Code](06-bill-splitter/code) · [Exercises](06-bill-splitter/exercises) |
 | 7 | if, elif, else | [Watch](https://youtu.be/_EuWDmryyU0) | [Code](07-if-elif-else/code) · [Exercises](07-if-elif-else/exercises) |
 | 8 | and, or, not | [Watch](https://youtu.be/7sRTSEFg0xU) | [Code](08-and-or-not/code) · [Exercises](08-and-or-not/exercises) |
+| 9 | while loops | [Playlist](https://www.youtube.com/playlist?list=PLD1cetPscGlA) | [Code](09-while/code) · [Exercises](09-while/exercises) |
+| 10 | for loops and range | [Playlist](https://www.youtube.com/playlist?list=PLD1cetPscGlA) | [Code](10-for-range/code) · [Exercises](10-for-range/exercises) |
+| 11 | Find any bug: errors and the debugger | [Playlist](https://www.youtube.com/playlist?list=PLD1cetPscGlA) | [Code](11-debugging/code) · [Exercises](11-debugging/exercises) |
 
 Code from the course trailer is in [`00-trailer`](00-trailer).
 
