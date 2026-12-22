@@ -13,6 +13,7 @@ Code, exercises and solutions from the free NetAcademy course on YouTube.
 | 5 | User input | [Watch](https://youtu.be/EEvCNp1a9N8) | [Code](05-input/code) · [Exercises](05-input/exercises) |
 | 6 | Project: bill splitter | [Watch](https://youtu.be/PX4pwULwKt8) | [Code](06-bill-splitter/code) · [Exercises](06-bill-splitter/exercises) |
 | 7 | if, elif, else | [Watch](https://youtu.be/_EuWDmryyU0) | [Code](07-if-elif-else/code) · [Exercises](07-if-elif-else/exercises) |
+| 8 | and, or, not | [Playlist](https://www.youtube.com/playlist?list=PLD1cetPscGlA) | [Code](08-and-or-not/code) · [Exercises](08-and-or-not/exercises) |
 
 Code from the course trailer is in [`00-trailer`](00-trailer).
 
