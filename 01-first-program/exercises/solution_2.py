@@ -1,0 +1,6 @@
+name = input("What is your name? ")
+print("Hello,", name)
+born = int(input("What year were you born? "))
+print("You will turn 50 in", born + 50)
+city = input("Where do you live? ")
+print("I hear", city, "is beautiful")

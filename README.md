@@ -1,0 +1,26 @@
+# Python Full Course for Beginners: Zero to Pro
+
+Code, exercises and solutions from the free NetAcademy course on YouTube.
+
+**[Watch the playlist](https://www.youtube.com/playlist?list=PLD1cetPscGlA)**
+
+| # | Episode | Video | Files |
+|---|---|---|---|
+| 1 | Write your first program | [Watch](https://youtu.be/ba057Pvvxc4) | [Code](01-first-program/code) · [Exercises](01-first-program/exercises) |
+| 2 | Set up your computer with VS Code | [Watch](https://youtu.be/MIaYjAyJYjM) | [Code](02-setup/code) · [Exercises](02-setup/exercises) |
+| 3 | Variables | [Playlist](https://www.youtube.com/playlist?list=PLD1cetPscGlA) | [Code](03-variables/code) · [Exercises](03-variables/exercises) |
+| 4 | Numbers and text | [Watch](https://youtu.be/dmSSFuxW3Cc) | [Code](04-numbers-and-text/code) · [Exercises](04-numbers-and-text/exercises) |
+| 5 | User input | [Watch](https://youtu.be/EEvCNp1a9N8) | [Code](05-input/code) · [Exercises](05-input/exercises) |
+| 6 | Project: bill splitter | [Playlist](https://www.youtube.com/playlist?list=PLD1cetPscGlA) | [Code](06-bill-splitter/code) · [Exercises](06-bill-splitter/exercises) |
+
+Code from the course trailer is in [`00-trailer`](00-trailer).
+
+## How to use it
+
+1. Click the green **Code** button, then **Download ZIP**, and unpack it.
+2. Open the folder in VS Code (episode 2 shows how).
+3. Try each exercise first. Then compare with `solution_1.py`, `solution_2.py` and so on.
+
+Everything was tested with Python 3.15.3.
+
+Stuck? Write the last line of the error in the comments under the video.
