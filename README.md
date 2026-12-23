@@ -17,6 +17,7 @@ Code, exercises and solutions from the free NetAcademy course on YouTube.
 | 9 | while loops | [Watch](https://youtu.be/SL5A44d9Iu8) | [Code](09-while/code) · [Exercises](09-while/exercises) |
 | 10 | for loops and range | [Watch](https://youtu.be/EI78t29B69M) | [Code](10-for-range/code) · [Exercises](10-for-range/exercises) |
 | 11 | Find any bug: errors and the debugger | [Watch](https://youtu.be/E-zywmNxBDU) | [Code](11-debugging/code) · [Exercises](11-debugging/exercises) |
+| 12 | Project: guess the number | Coming soon | [Code](12-guess-the-number/code) · [Exercises](12-guess-the-number/exercises) |
 
 Code from the course trailer is in [`00-trailer`](00-trailer).
 
