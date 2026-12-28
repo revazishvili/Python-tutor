@@ -18,7 +18,7 @@ Code, exercises and solutions from the free NetAcademy course on YouTube.
 | 10 | for loops and range | [Watch](https://youtu.be/EI78t29B69M) | [Code](10-for-range/code) · [Exercises](10-for-range/exercises) |
 | 11 | Find any bug: errors and the debugger | [Watch](https://youtu.be/E-zywmNxBDU) | [Code](11-debugging/code) · [Exercises](11-debugging/exercises) |
 | 12 | Project: guess the number | [Watch](https://youtu.be/FACUWpfMn40) | [Code](12-guess-the-number/code) · [Exercises](12-guess-the-number/exercises) |
-| 13 | Lists | [Watch](https://youtu.be/RbZFpNMANck) | [Code](13-lists/code) · [Exercises](13-lists/exercises) |
+| 13 | Lists | [Watch](https://youtu.be/kgUoyqJYRaQ) | [Code](13-lists/code) · [Exercises](13-lists/exercises) |
 | 14 | Tuples and sets | [Watch](https://youtu.be/y2c17OKzfYI) | [Code](14-tuples-sets/code) · [Exercises](14-tuples-sets/exercises) |
 | 15 | Dictionaries | [Watch](https://youtu.be/akDJj1tvVQo) | [Code](15-dictionaries/code) · [Exercises](15-dictionaries/exercises) |
 
