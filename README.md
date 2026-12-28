@@ -21,6 +21,7 @@ Code, exercises and solutions from the free NetAcademy course on YouTube.
 | 13 | Lists | [Watch](https://youtu.be/kgUoyqJYRaQ) | [Code](13-lists/code) · [Exercises](13-lists/exercises) |
 | 14 | Tuples and sets | [Watch](https://youtu.be/y2c17OKzfYI) | [Code](14-tuples-sets/code) · [Exercises](14-tuples-sets/exercises) |
 | 15 | Dictionaries | [Watch](https://youtu.be/akDJj1tvVQo) | [Code](15-dictionaries/code) · [Exercises](15-dictionaries/exercises) |
+| 16 | Functions | Coming soon | [Code](16-functions/code) · [Exercises](16-functions/exercises) |
 
 Code from the course trailer is in [`00-trailer`](00-trailer).
 
