@@ -26,6 +26,7 @@ Code, exercises and solutions from the free NetAcademy course on YouTube.
 | 18 | Comprehensions and text tools | [Watch](https://youtu.be/aWANkkbXhQA) | [Code](18-comprehensions/code) · [Exercises](18-comprehensions/exercises) |
 | 19 | Project: a contact book | [Watch](https://youtu.be/c9clBVsIt9I) | [Code](19-contact-book/code) · [Exercises](19-contact-book/exercises) |
 | 20 | Reading and writing files | [Watch](https://youtu.be/69XmhVfxg6M) | [Code](20-files/code) · [Exercises](20-files/exercises) |
+| 21 | CSV and JSON | Coming soon | [Code](21-csv-json/code) · [Exercises](21-csv-json/exercises) |
 
 Code from the course trailer is in [`00-trailer`](00-trailer).
 

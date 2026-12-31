@@ -1,0 +1,9 @@
+{
+  "city": "Lisbon",
+  "now": {"temp": 17.5, "rain": false},
+  "days": [
+    {"day": "Mon", "high": 18},
+    {"day": "Tue", "high": 21},
+    {"day": "Wed", "high": 16}
+  ]
+}
