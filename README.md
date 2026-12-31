@@ -25,6 +25,7 @@ Code, exercises and solutions from the free NetAcademy course on YouTube.
 | 17 | Return values, arguments and scope | [Watch](https://youtu.be/NpjfBPkc1Ls) | [Code](17-return-scope/code) · [Exercises](17-return-scope/exercises) |
 | 18 | Comprehensions and text tools | [Watch](https://youtu.be/aWANkkbXhQA) | [Code](18-comprehensions/code) · [Exercises](18-comprehensions/exercises) |
 | 19 | Project: a contact book | [Watch](https://youtu.be/c9clBVsIt9I) | [Code](19-contact-book/code) · [Exercises](19-contact-book/exercises) |
+| 20 | Reading and writing files | Coming soon | [Code](20-files/code) · [Exercises](20-files/exercises) |
 
 Code from the course trailer is in [`00-trailer`](00-trailer).
 
