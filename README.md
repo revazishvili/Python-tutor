@@ -24,7 +24,7 @@ Code, exercises and solutions from the free NetAcademy course on YouTube.
 | 16 | Functions | [Watch](https://youtu.be/we3k4KNxu8Y) | [Code](16-functions/code) · [Exercises](16-functions/exercises) |
 | 17 | Return values, arguments and scope | [Watch](https://youtu.be/NpjfBPkc1Ls) | [Code](17-return-scope/code) · [Exercises](17-return-scope/exercises) |
 | 18 | Comprehensions and text tools | [Watch](https://youtu.be/aWANkkbXhQA) | [Code](18-comprehensions/code) · [Exercises](18-comprehensions/exercises) |
-| 19 | Project: a contact book | Coming soon | [Code](19-contact-book/code) · [Exercises](19-contact-book/exercises) |
+| 19 | Project: a contact book | [Watch](https://youtu.be/c9clBVsIt9I) | [Code](19-contact-book/code) · [Exercises](19-contact-book/exercises) |
 
 Code from the course trailer is in [`00-trailer`](00-trailer).
 
