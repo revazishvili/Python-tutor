@@ -8,7 +8,7 @@ Code, exercises and solutions from the free NetAcademy course on YouTube.
 |---|---|---|---|
 | 1 | Write your first program | [Watch](https://youtu.be/ba057Pvvxc4) | [Code](01-first-program/code) · [Exercises](01-first-program/exercises) |
 | 2 | Set up your computer with VS Code | [Watch](https://youtu.be/MIaYjAyJYjM) | [Code](02-setup/code) · [Exercises](02-setup/exercises) |
-| 3 | Variables | Coming soon | [Code](03-variables/code) · [Exercises](03-variables/exercises) |
+| 3 | Variables | [Watch](https://youtu.be/UXPcXnXYx-s) | [Code](03-variables/code) · [Exercises](03-variables/exercises) |
 | 4 | Numbers and text | [Watch](https://youtu.be/dmSSFuxW3Cc) | [Code](04-numbers-and-text/code) · [Exercises](04-numbers-and-text/exercises) |
 | 5 | User input | [Watch](https://youtu.be/EEvCNp1a9N8) | [Code](05-input/code) · [Exercises](05-input/exercises) |
 | 6 | Project: bill splitter | [Watch](https://youtu.be/PX4pwULwKt8) | [Code](06-bill-splitter/code) · [Exercises](06-bill-splitter/exercises) |
