@@ -1,0 +1,4 @@
+Monday: I started to learn Python.
+Tuesday: My first loop works!
+Wednesday: I built a contact book.
+Thursday: I can write files.

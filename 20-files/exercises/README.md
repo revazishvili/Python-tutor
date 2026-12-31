@@ -1,6 +1,6 @@
 # Exercises: episode 20
 
-The code from the video is in `code/`: `contacts.py` remembers your contacts, `diary.py` adds a day, `notes.py` and `read.py` write and read a file, `score.py` saves a number, `missing.py` checks if a file is there.
+The code from the video is in `code/`: `contacts.py` remembers your contacts, `diary.py` adds a day to `diary.txt`, `notes.py` and `read.py` write and read a file, `score.py` saves a number, `missing.py` checks if a file is there.
 
 ## 1. How often?
 Write a program that shows how often you started it. It keeps the number in the file `runs.txt`.
