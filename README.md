@@ -30,7 +30,7 @@ Code, exercises and solutions from the free NetAcademy course on YouTube.
 | 22 | Exceptions: try and except | [Watch](https://youtu.be/rG8crugIBR8) | [Code](22-exceptions/code) · [Exercises](22-exceptions/exercises) |
 | 23 | Modules and the standard library | [Watch](https://youtu.be/dIHLm0AU8kk) | [Code](23-standard-library/code) · [Exercises](23-standard-library/exercises) |
 | 24 | pip and virtual environments | [Watch](https://youtu.be/z5n9Gr_D32k) | [Code](24-pip-venv/code) · [Exercises](24-pip-venv/exercises) |
-| 25 | Project: expense tracker | Coming soon | [Code](25-expense-tracker/code) · [Exercises](25-expense-tracker/exercises) |
+| 25 | Project: expense tracker | [Watch](https://youtu.be/SOP64AnhdEA) | [Code](25-expense-tracker/code) · [Exercises](25-expense-tracker/exercises) |
 
 Code from the course trailer is in [`00-trailer`](00-trailer).
 
