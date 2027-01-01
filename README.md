@@ -28,7 +28,7 @@ Code, exercises and solutions from the free NetAcademy course on YouTube.
 | 20 | Reading and writing files | [Watch](https://youtu.be/69XmhVfxg6M) | [Code](20-files/code) · [Exercises](20-files/exercises) |
 | 21 | CSV and JSON | [Watch](https://youtu.be/gU6HW5O2KGM) | [Code](21-csv-json/code) · [Exercises](21-csv-json/exercises) |
 | 22 | Exceptions: try and except | [Watch](https://youtu.be/rG8crugIBR8) | [Code](22-exceptions/code) · [Exercises](22-exceptions/exercises) |
-| 23 | Modules and the standard library | Coming soon | [Code](23-standard-library/code) · [Exercises](23-standard-library/exercises) |
+| 23 | Modules and the standard library | [Watch](https://youtu.be/dIHLm0AU8kk) | [Code](23-standard-library/code) · [Exercises](23-standard-library/exercises) |
 
 Code from the course trailer is in [`00-trailer`](00-trailer).
 
