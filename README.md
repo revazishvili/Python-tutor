@@ -27,6 +27,7 @@ Code, exercises and solutions from the free NetAcademy course on YouTube.
 | 19 | Project: a contact book | [Watch](https://youtu.be/c9clBVsIt9I) | [Code](19-contact-book/code) · [Exercises](19-contact-book/exercises) |
 | 20 | Reading and writing files | [Watch](https://youtu.be/69XmhVfxg6M) | [Code](20-files/code) · [Exercises](20-files/exercises) |
 | 21 | CSV and JSON | [Watch](https://youtu.be/gU6HW5O2KGM) | [Code](21-csv-json/code) · [Exercises](21-csv-json/exercises) |
+| 22 | Exceptions: try and except | Coming soon | [Code](22-exceptions/code) · [Exercises](22-exceptions/exercises) |
 
 Code from the course trailer is in [`00-trailer`](00-trailer).
 
