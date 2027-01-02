@@ -31,7 +31,8 @@ Code, exercises and solutions from the free NetAcademy course on YouTube.
 | 23 | Modules and the standard library | [Watch](https://youtu.be/dIHLm0AU8kk) | [Code](23-standard-library/code) · [Exercises](23-standard-library/exercises) |
 | 24 | pip and virtual environments | [Watch](https://youtu.be/z5n9Gr_D32k) | [Code](24-pip-venv/code) · [Exercises](24-pip-venv/exercises) |
 | 25 | Project: expense tracker | [Watch](https://youtu.be/SOP64AnhdEA) | [Code](25-expense-tracker/code) · [Exercises](25-expense-tracker/exercises) |
-| 26 | Classes and objects | Coming soon | [Code](26-classes/code) · [Exercises](26-classes/exercises) |
+| 26 | Classes and objects | [Watch](https://youtu.be/chXNMBcme4Y) | [Code](26-classes/code) · [Exercises](26-classes/exercises) |
+| 27 | Special methods | Coming soon | [Code](27-special-methods/code) · [Exercises](27-special-methods/exercises) |
 
 Code from the course trailer is in [`00-trailer`](00-trailer).
 
